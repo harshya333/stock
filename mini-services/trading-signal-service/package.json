@@ -1,0 +1,17 @@
+{
+  "name": "trading-signal-service",
+  "version": "1.0.0",
+  "description": "Algo Trading Signal System - FastAPI Backend",
+  "main": "main.py",
+  "scripts": {
+    "dev": "python3 main.py",
+    "start": "uvicorn main:app --host 0.0.0.0 --port 8000 --no-reload"
+  },
+  "dependencies": {
+    "fastapi": ">=0.104.0",
+    "uvicorn": ">=0.24.0",
+    "pandas": ">=2.0.0",
+    "numpy": ">=1.24.0",
+    "requests": ">=2.31.0"
+  }
+}
